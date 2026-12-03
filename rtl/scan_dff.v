@@ -24,7 +24,7 @@ module scan_dff(
     input clk,
     input d,
     input scan_in,
-    input scan_enable,
+    input scan_enable, //This signal selects the operating mode.
     output reg q
 );
 
