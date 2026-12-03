@@ -56,7 +56,7 @@ begin
     4'b1010: alu_result = A + 1;        // Increment
     4'b1011: alu_result = A - 1;        // Decrement
 
-    4'b1100: alu_result = A + B + 1;    // Add with Carry
+        4'b1100: alu_result = (A < B ) ? 4''b0001 : 4'b0000;   
 
     4'b1101:
         alu_result = (A > B) ? 4'b0001 : 4'b0000;
